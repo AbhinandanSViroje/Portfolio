@@ -1,0 +1,23 @@
+:root {
+  font-family: Georgia, serif;
+  color: #2b1c18;
+  background: #f4e7c8;
+}
+
+body {
+  margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+main {
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #fff8e8;
+  border: 2px solid #6b1f2a;
+  border-radius: 12px;
+  width: calc(100% - 24px);
+}
